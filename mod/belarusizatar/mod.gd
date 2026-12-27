@@ -4,6 +4,7 @@ extends Node
 
 const LANG := "be"
 const TITLE := "Беларуская"
+const CREDIT := "Беларуская                    mashninski"
 var dir := ""
 var tex := {}
 var icons := {}
@@ -47,6 +48,8 @@ func _on_node_added(n: Node) -> void:
 	if n.scene_file_path == "res://Scenes/titlescreen.tscn":
 		_add_language(n)
 	if TranslationServer.get_locale() != LANG: return
+	if n.scene_file_path == "res://Scenes/credits.tscn":
+		_add_credit(n)
 	if n is Sprite2D or n is TextureRect:
 		var r = _be_tex(n.texture)
 		if r: n.texture = r
@@ -65,6 +68,19 @@ func _add_language(root: Node) -> void:
 	box.move_child(c, 1)
 	c.owner = root
 	c.get_node("Button").owner = root
+
+## Радок перакладчыка ў канцы сьпісу «Пераклад» (толькі калі ўключаная беларуская).
+func _add_credit(root: Node) -> void:
+	var box := root.get_node_or_null("3/Names") as VBoxContainer
+	if box == null or box.has_node("Belarusizatar"): return
+	var src := box.get_node_or_null("RichTextLabel3") as RichTextLabel
+	if src == null: return
+	var c := src.duplicate() as RichTextLabel
+	c.name = "Belarusizatar"
+	c.text = CREDIT
+	# Радкоў стала больш: крыху сьцішыць прамежкі, каб сьпіс застаўся на экране
+	box.add_theme_constant_override("separation", box.get_theme_constant("separation") - 2)
+	box.add_child(c)
 
 func _be_tex(t: Texture2D) -> Texture2D:
 	if t == null or not t.resource_path.begins_with("res://UI/Multilingual/"): return null
