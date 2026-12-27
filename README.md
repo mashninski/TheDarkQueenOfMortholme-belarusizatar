@@ -4,13 +4,13 @@
 
 **Аўтар перакладу:** mashninski · Telegram: [t.me/mashninski](https://t.me/mashninski)
 
-**Вэрсія перакладу:** 1.1 · **Гульня:** зборка Steam 25203189, Windows
+**Вэрсія перакладу:** 1.2 · **Гульня:** зборка Steam 25203189, Windows
 
 ### [⬇️ Спампаваць](https://github.com/mashninski/TheDarkQueenOfMortholme-belarusizatar/releases/latest)
 
 ### Як усталяваць
 
-1. Спампуй **DarkQueenOfMortholme_Belarusian_v1.1.zip** і распакуй цалкам у любую папку.
+1. Спампуй **DarkQueenOfMortholme_Belarusian_v1.2.zip** і распакуй цалкам у любую папку.
 2. Зачыні гульню і двойчы пстрыкні `Install.bat`. Усталёўшчык сам знойдзе гульню ў Steam. Калі не знойдзе, спытае папку з `The Dark Queen of Mortholme.exe`.
 3. Запускай гульню праз Steam, як звычайна: яна адразу будзе па-беларуску. Іншую мову можна выбраць у мэню «Мова».
 
