@@ -15,7 +15,7 @@ REMOVE
 Uninstall.bat deletes only what was added and restores your previous language.
 
 NOTES
-Made with AI help and proofread. There was no full playthrough: the menu, the opening, a
+The translation is proofread. There was no full playthrough: the menu, the opening, a
 fight, the replies and the width of every line were checked. Gamepad play and Linux/Steam
 Deck were not tested. Tested on Steam build 25203189 (Windows).
 
